@@ -1,0 +1,40 @@
+# Godot 4+
+.godot/
+/android/
+.import/
+.nomedia
+export.cfg
+export_credentials.cfg
+*.tmp
+*.translation
+~*.dll
+
+# C# / .NET
+.mono/
+data_*/
+mono_crash.*.json
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Exports
+*.exe
+/build/
+
+# Blender
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.pyc
+
+# Rendus intermédiaires
+docs/art/**/*_brut.png
+docs/art/**/*_raw_*.png
+
+# Privé
+tools/
+docs/*.md

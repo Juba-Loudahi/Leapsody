@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/Player/PlayerController.cs" id="1_ctrl"]
+[ext_resource type="PackedScene" path="res://assets/characters/lyo/lyo.glb" id="2_lyo"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.35
+height = 1.6
+
+[node name="Player" type="CharacterBody3D" node_paths=PackedStringArray("Visual")]
+floor_max_angle = 0.872665
+floor_snap_length = 0.3
+script = ExtResource("1_ctrl")
+Visual = NodePath("Visual")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Visual" type="Node3D" parent="."]
+
+[node name="Lyo" parent="Visual" instance=ExtResource("2_lyo")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
